@@ -1,0 +1,41 @@
+1. Did the three model architectures classify the breed of dog in Dog_01.jpg to be the same breed?
+
+    Yes. All three CNN architectures classified Golden_retriever_01.jpg as a golden retriever.
+    AlexNet: Golden Retriever
+    ResNet: Golden Retriever
+    VGG: Golden Retriever
+    Therefore, there were no differences between the three models for Dog_01.jpg.
+
+2. Did each model classify Dog_01.jpg and Dog_02.jpg as the same breed?
+
+    Yes. All three models classified both dog images as golden retrievers.
+    Model	        Dog_01	            Dog_02	            Same?
+    AlexNet	        Golden Retriever	Golden Retriever	Yes
+    ResNet	        Golden Retriever	Golden Retriever	Yes
+    VGG	            Golden Retriever	Golden Retriever	Yes
+    So, the horizontal flip of the image did not cause any of the models to change its breed classification.
+
+3. Did all three models correctly classify the animal and object as not dogs?
+    Yes. All three models correctly identified both Rabbit_01.jpg and Coffee_mug_01.jpg as not dogs.
+    There was a difference in the rabbit's specific classification:
+    AlexNet: classified the rabbit as hare
+    ResNet: classified the rabbit as hare
+    VGG: classified the rabbit as rabbit
+    However, hare and rabbit were both correctly classified as non-dogs, as shown by PetLabelDog: 0 and ClassLabelDog: 0 for these images.
+    All three models correctly classified the coffee mug as coffee mug, and correctly identified it as not a dog.
+
+    4. Which model performed best?
+    VGG performed the best on the four uploaded images.
+
+    VGG correctly classified all 4 out of 4 images, giving it a 100% match rate:
+        Golden Retriever #1 → Correct
+        Golden Retriever #2 → Correct
+        Rabbit → Correct
+        Coffee mug → Correct
+
+    By comparison:
+    AlexNet: 3/4 correct = 75%
+    ResNet: 3/4 correct = 75%
+    VGG: 4/4 correct = 100%
+
+    Therefore, I would select VGG as the best model for these uploaded images because it was the only model that correctly classified all four images, including both dog breeds and the two non-dog images. Its pct_match was 100%, compared with 75% for both AlexNet and ResNet.
